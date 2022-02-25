@@ -6,6 +6,6 @@
     - [Reference](https://www.incometax.gov.in/iec/foportal/downloads)
 
 ### Markdown
-    - Learn Mardown language
-      - [Overview](https://www.markdownguide.org/getting-started/)
-      - [Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+* Learn Mardown language
+  - [Overview](https://www.markdownguide.org/getting-started/)
+  - [Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
